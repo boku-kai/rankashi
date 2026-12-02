@@ -1,0 +1,213 @@
+{
+ "id": "w252",
+ "repo": "rankashi",
+ "repository": "https://github.com/boku-kai/rankashi",
+ "title": "蘭花詩",
+ "writer": "董其昌",
+ "script": "草書",
+ "era": "明",
+ "country": "中国",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [],
+ "books": [
+  {
+   "dir": "ndl/902727",
+   "title": "蘭花詩 : 草書",
+   "year": 1878,
+   "source": "https://dl.ndl.go.jp/pid/902727",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/902727/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/902727/images/001.jpg",
+     "thumb": "ndl/902727/thumbs/001.jpg",
+     "frame": 1,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000001",
+     "width": 5052,
+     "height": 3330,
+     "rect": [
+      0,
+      167,
+      2799,
+      3011
+     ]
+    },
+    {
+     "file": "ndl/902727/images/002.jpg",
+     "thumb": "ndl/902727/thumbs/002.jpg",
+     "frame": 2,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000002",
+     "width": 5052,
+     "height": 3330,
+     "rect": [
+      0,
+      177,
+      5052,
+      3006
+     ]
+    },
+    {
+     "file": "ndl/902727/images/003.jpg",
+     "thumb": "ndl/902727/thumbs/003.jpg",
+     "frame": 3,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000003",
+     "width": 5102,
+     "height": 3350,
+     "rect": [
+      0,
+      148,
+      5102,
+      3010
+     ]
+    },
+    {
+     "file": "ndl/902727/images/004.jpg",
+     "thumb": "ndl/902727/thumbs/004.jpg",
+     "frame": 4,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000004",
+     "width": 5052,
+     "height": 3330,
+     "rect": [
+      0,
+      121,
+      5047,
+      3006
+     ]
+    },
+    {
+     "file": "ndl/902727/images/005.jpg",
+     "thumb": "ndl/902727/thumbs/005.jpg",
+     "frame": 5,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000005",
+     "width": 5052,
+     "height": 3330,
+     "rect": [
+      0,
+      182,
+      5052,
+      3006
+     ]
+    },
+    {
+     "file": "ndl/902727/images/006.jpg",
+     "thumb": "ndl/902727/thumbs/006.jpg",
+     "frame": 6,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000006",
+     "width": 5092,
+     "height": 3330,
+     "rect": [
+      0,
+      102,
+      5092,
+      3009
+     ]
+    },
+    {
+     "file": "ndl/902727/images/007.jpg",
+     "thumb": "ndl/902727/thumbs/007.jpg",
+     "frame": 7,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000007",
+     "width": 5052,
+     "height": 3370,
+     "rect": [
+      0,
+      157,
+      5052,
+      3213
+     ]
+    },
+    {
+     "file": "ndl/902727/images/008.jpg",
+     "thumb": "ndl/902727/thumbs/008.jpg",
+     "frame": 8,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000008",
+     "width": 5052,
+     "height": 3340,
+     "rect": [
+      0,
+      106,
+      5052,
+      3016
+     ]
+    },
+    {
+     "file": "ndl/902727/images/009.jpg",
+     "thumb": "ndl/902727/thumbs/009.jpg",
+     "frame": 9,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000009",
+     "width": 5092,
+     "height": 3340,
+     "rect": [
+      0,
+      173,
+      5092,
+      3167
+     ]
+    },
+    {
+     "file": "ndl/902727/images/010.jpg",
+     "thumb": "ndl/902727/thumbs/010.jpg",
+     "frame": 10,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000010",
+     "width": 5042,
+     "height": 3329,
+     "rect": [
+      0,
+      171,
+      5042,
+      3015
+     ]
+    },
+    {
+     "file": "ndl/902727/images/011.jpg",
+     "thumb": "ndl/902727/thumbs/011.jpg",
+     "frame": 11,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000011",
+     "width": 5042,
+     "height": 3329,
+     "rect": [
+      0,
+      86,
+      5042,
+      3010
+     ]
+    },
+    {
+     "file": "ndl/902727/images/012.jpg",
+     "thumb": "ndl/902727/thumbs/012.jpg",
+     "frame": 12,
+     "original": "https://dl.ndl.go.jp/api/iiif/902727/R0000012",
+     "width": 5072,
+     "height": 3279,
+     "rect": [
+      1258,
+      91,
+      3814,
+      3018
+     ]
+    }
+   ]
+  }
+ ],
+ "glyphs": {
+  "index": "glyphs/glyphs.json",
+  "count": 52,
+  "books": [
+   {
+    "book": "蘭花詩 (1878 年の複製)",
+    "year": "1878",
+    "source": "https://dl.ndl.go.jp/pid/902727",
+    "holder": "国立国会図書館",
+    "count": 52,
+    "scripts": {
+     "草書": 52
+    }
+   }
+  ]
+ }
+}
